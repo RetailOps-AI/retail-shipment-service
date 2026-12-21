@@ -1,0 +1,56 @@
+INSERT INTO shipments (
+    shipment_id,
+    order_id,
+    carrier,
+    tracking_number,
+    shipment_status,
+    shipped_date,
+    estimated_delivery,
+    delivered_date,
+    delay_reason
+)
+VALUES
+(
+    'SHPT-1001',
+    'ORD-1001',
+    'FedEx',
+    'FDX100001',
+    'IN_TRANSIT',
+    '2026-12-14T10:00:00Z',
+    '2026-12-18',
+    NULL,
+    NULL
+),
+(
+    'SHPT-1002',
+    'ORD-1002',
+    'UPS',
+    'UPS100002',
+    'PENDING',
+    NULL,
+    NULL,
+    NULL,
+    NULL
+),
+(
+    'SHPT-1003',
+    'ORD-1003',
+    'USPS',
+    'USPS100003',
+    'DELAYED',
+    '2026-12-12T09:00:00Z',
+    '2026-12-20',
+    NULL,
+    'Severe weather conditions'
+),
+(
+    'SHPT-1004',
+    'ORD-1004',
+    'FedEx',
+    'FDX100004',
+    'DELIVERED',
+    '2026-12-10T08:00:00Z',
+    '2026-12-15',
+    '2026-12-15T14:30:00Z',
+    NULL
+);

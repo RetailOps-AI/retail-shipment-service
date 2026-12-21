@@ -1,0 +1,1 @@
+CREATE INDEX idx_shipments_status ON shipments(shipment_status);
